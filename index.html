@@ -35,7 +35,7 @@ h1{font-size:clamp(40px,12vw,56px);line-height:.95;font-weight:800;letter-spacin
   border-radius:6px;transform:rotate(4deg);box-shadow:0 10px 24px rgba(40,60,0,.28);
   animation:pop .9s cubic-bezier(.2,1.4,.4,1) both,bob 4s ease-in-out 1s infinite;
 }
-.card svg{display:block;width:100%;height:auto;border-radius:3px}
+.card img{display:block;width:100%;height:auto;border-radius:3px}
 @keyframes pop{from{transform:rotate(-14deg) scale(.4);opacity:0}to{transform:rotate(4deg) scale(1);opacity:1}}
 @keyframes bob{50%{transform:rotate(2deg) translateY(-6px)}}
 .when{margin-top:26px;font-size:22px;font-weight:700}
@@ -45,7 +45,7 @@ h1{font-size:clamp(40px,12vw,56px);line-height:.95;font-weight:800;letter-spacin
 .row{display:flex;align-items:center;gap:12px;margin-top:26px}
 .row .lbl{font-size:15px;color:var(--soft)}
 .mini{width:44px;height:44px;border-radius:50%;overflow:hidden;background:#f4f1fa;border:2px solid #fff;flex:none}
-.mini svg{width:150%;margin:-6% 0 0 -25%}
+.mini img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;display:block}
 .host{font-weight:700;font-size:18px}
 .place{margin-top:20px;font-size:16px;color:var(--soft)}
 .msg{margin-top:26px;font-size:18px;line-height:1.4}
@@ -85,7 +85,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
   <div class="chips"><span class="chip">5 minutinhos</span><span class="chip">sem pressa</span><span class="chip">🍂</span></div>
 
   <div class="row">
-    <div class="mini"><svg viewBox="0 0 200 240"><use href="#none"/></svg></div>
+    <div class="mini"><img src="Gemini_Generated_Image_d4c16d036bc30d7d.jpeg" alt=""></div>
     <div><div class="lbl">Anfitrião</div><div class="host" id="host">Seu nome</div></div>
   </div>
   <p class="place">📍 <span id="place">Local secreto (te encontro na saída)</span></p>
@@ -114,9 +114,6 @@ const $=id=>document.getElementById(id);
 $("title").textContent=CONFIG.titulo; document.title=CONFIG.titulo;
 $("date").textContent=CONFIG.data; $("time").textContent=CONFIG.hora;
 $("host").textContent=CONFIG.anfitriao; $("place").textContent=CONFIG.local; $("msg").textContent=CONFIG.mensagem;
-
-// mini avatar = cópia do avatar grande
-document.querySelector(".mini svg").innerHTML=document.querySelector(".card svg").innerHTML;
 
 // folhas caindo
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
