@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>pausa pro cigarrinho 🚬</title>
+<meta name="description" content="E aí, parceira. Vamos fumar?.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+/* ====== EDITE AQUI NO JS (CONFIG) o nome, data, hora e whatsapp ====== */
+:root{
+  --ink:#1d2410; --soft:#3c4a1f; --chip:#dfe99a;
+  --leaf1:#d9782b; --leaf2:#b9541e; --leaf3:#e8a53a;
+}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{
+  font-family:"Bricolage Grotesque",system-ui,sans-serif;
+  color:var(--ink);
+  background:
+    repeating-linear-gradient(84deg,transparent 0 7px,rgba(70,130,20,.16) 7px 8px),
+    repeating-linear-gradient(96deg,transparent 0 11px,rgba(255,255,160,.18) 11px 12px),
+    radial-gradient(120% 80% at 70% 0%,#e6ee7a 0%,#c7dc48 45%,#9bc238 100%);
+  background-attachment:fixed;
+  overflow-x:hidden;
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+}
+main{max-width:480px;margin:0 auto;padding:36px 24px 48px;position:relative;z-index:2}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+h1{font-size:clamp(40px,12vw,56px);line-height:.95;font-weight:800;letter-spacing:-.03em;padding-top:28px;flex:1}
+.card{
+  width:46%;max-width:190px;flex:none;background:#f4f1fa;padding:6px 6px 0;
+  border-radius:6px;transform:rotate(4deg);box-shadow:0 10px 24px rgba(40,60,0,.28);
+  animation:pop .9s cubic-bezier(.2,1.4,.4,1) both,bob 4s ease-in-out 1s infinite;
+}
+.card svg{display:block;width:100%;height:auto;border-radius:3px}
+@keyframes pop{from{transform:rotate(-14deg) scale(.4);opacity:0}to{transform:rotate(4deg) scale(1);opacity:1}}
+@keyframes bob{50%{transform:rotate(2deg) translateY(-6px)}}
+.when{margin-top:26px;font-size:22px;font-weight:700}
+.when small{display:block;font-size:19px;font-weight:400;color:var(--soft);margin-top:2px}
+.chips{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.chip{background:var(--chip);border:1.5px solid rgba(29,36,16,.35);border-radius:10px;padding:6px 12px;font-weight:700;font-size:14px}
+.row{display:flex;align-items:center;gap:12px;margin-top:26px}
+.row .lbl{font-size:15px;color:var(--soft)}
+.mini{width:44px;height:44px;border-radius:50%;overflow:hidden;background:#f4f1fa;border:2px solid #fff;flex:none}
+.mini svg{width:150%;margin:-6% 0 0 -25%}
+.host{font-weight:700;font-size:18px}
+.place{margin-top:20px;font-size:16px;color:var(--soft)}
+.msg{margin-top:26px;font-size:18px;line-height:1.4}
+.btns{display:flex;gap:10px;margin-top:30px}
+button{
+  font:inherit;font-weight:800;font-size:17px;border:0;border-radius:999px;padding:15px 22px;cursor:pointer;flex:1;
+  transition:transform .15s;
+}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.yes{background:var(--ink);color:#eef5b0}
+.no{background:rgba(255,255,255,.55);color:var(--ink)}
+.no.dodge{position:relative}
+#resp{margin-top:26px;padding:18px;border-radius:16px;background:rgba(255,255,255,.6);font-size:18px;line-height:1.35;display:none}
+#resp a{display:inline-block;margin-top:12px;background:var(--ink);color:#eef5b0;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:800}
+.leaf{position:fixed;top:-60px;width:26px;height:26px;z-index:1;pointer-events:none;will-change:transform;
+  animation:fall linear infinite}
+.leaf.f{z-index:3}
+@keyframes fall{
+  0%{transform:translate3d(0,-60px,0) rotate(0)}
+  50%{transform:translate3d(var(--sx),55vh,0) rotate(180deg)}
+  100%{transform:translate3d(calc(var(--sx)*-.6),112vh,0) rotate(400deg)}
+}
+@media (prefers-reduced-motion:reduce){.leaf{display:none}.card{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1 id="title">pausa pro cigarrinho 🚬💨</h1>
+    <div class="card" aria-label="Avatar do anfitrião">
+      <svg viewBox="0 0 200 240" role="img" aria-label="Avatar ilustrado: homem de barba, óculos escuros na cabeça, camisa roxa e branca e corrente prateada">
+        <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9d4ee"/><stop offset="1" stop-color="#f3eefb"/></linearGradient></defs>
+        <rect width="200" height="240" fill="url(#bg)"/>
+        <!-- camisa metade branca / metade roxa -->
+        <path d="M0 240V208Q30 188 72 184H100V240Z" fill="#f7f5fc"/>
+        <path d="M100 184H128Q170 188 200 208V240H100Z" fill="#4b2a86"/>
+        <circle cx="158" cy="222" r="10" fill="none" stroke="#fff" stroke-width="3"/>
+        <!-- pescoço e gola -->
+        <rect x="80" y="160" width="40" height="30" fill="#7a4d33"/>
+        <path d="M70 184Q100 205 130 184L126 176Q100 194 74 176Z" fill="#fff"/>
+        <!-- corrente -->
+        <path d="M76 178Q100 232 124 178" fill="none" stroke="#d6dae2" stroke-width="3.5" stroke-dasharray="6 2.5" stroke-linecap="round"/>
+        <!-- orelhas e cabeça -->
+        <ellipse cx="48" cy="112" rx="8" ry="13" fill="#8a5739"/>
+        <ellipse cx="152" cy="112" rx="8" ry="13" fill="#8a5739"/>
+        <ellipse cx="100" cy="106" rx="52" ry="62" fill="#9a6544"/>
+        <!-- cabelo -->
+        <path d="M46 102Q38 44 100 38Q162 44 154 102Q150 72 128 64Q100 56 72 64Q50 74 46 102Z" fill="#17120f"/>
+        <g fill="#17120f"><circle cx="58" cy="66" r="9"/><circle cx="74" cy="50" r="10"/><circle cx="96" cy="44" r="10"/><circle cx="118" cy="46" r="10"/><circle cx="138" cy="56" r="10"/><circle cx="148" cy="74" r="8"/><circle cx="50" cy="84" r="7"/></g>
+        <!-- óculos na cabeça -->
+        <g transform="rotate(-3 100 40)">
+          <rect x="66" y="30" width="30" height="15" rx="3" fill="#20212b" stroke="#000" stroke-width="3"/>
+          <rect x="104" y="30" width="30" height="15" rx="3" fill="#20212b" stroke="#000" stroke-width="3"/>
+          <path d="M96 34H104" stroke="#000" stroke-width="3"/>
+          <path d="M70 34l10-1M108 34l10-1" stroke="#6b7280" stroke-width="2" opacity=".6"/>
+        </g>
+        <!-- sobrancelhas + piercing -->
+        <path d="M58 84Q78 72 96 82" fill="none" stroke="#17120f" stroke-width="7" stroke-linecap="round"/>
+        <path d="M104 82Q122 72 142 84" fill="none" stroke="#17120f" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="138" cy="80" r="2.6" fill="#e5e7eb" stroke="#6b7280" stroke-width=".8"/>
+        <!-- olhos de boneca -->
+        <ellipse cx="78" cy="100" rx="16" ry="11" fill="#fff"/>
+        <ellipse cx="122" cy="100" rx="16" ry="11" fill="#fff"/>
+        <circle cx="79" cy="102" r="8.5" fill="#3b2316"/><circle cx="121" cy="102" r="8.5" fill="#3b2316"/>
+        <circle cx="79" cy="102" r="4" fill="#000"/><circle cx="121" cy="102" r="4" fill="#000"/>
+        <circle cx="82" cy="99" r="2.2" fill="#fff"/><circle cx="124" cy="99" r="2.2" fill="#fff"/>
+        <path d="M60 98Q78 86 96 98" fill="#9a6544" opacity=".9"/>
+        <path d="M104 98Q122 86 140 98" fill="#9a6544" opacity=".9"/>
+        <path d="M60 98Q78 88 96 98M104 98Q122 88 140 98" fill="none" stroke="#0d0907" stroke-width="3" stroke-linecap="round"/>
+        <path d="M58 97l-5-3M142 97l5-3" stroke="#0d0907" stroke-width="3" stroke-linecap="round"/>
+        <path d="M60 106Q78 116 96 106M104 106Q122 116 140 106" fill="none" stroke="#c98f8f" stroke-width="2" opacity=".6"/>
+        <!-- nariz -->
+        <path d="M96 112Q100 128 104 112" fill="none" stroke="#6b4129" stroke-width="2.5" stroke-linecap="round"/>
+        <ellipse cx="95" cy="126" rx="4" ry="2.5" fill="#5b3622"/><ellipse cx="105" cy="126" rx="4" ry="2.5" fill="#5b3622"/>
+        <!-- barba -->
+        <path d="M50 112Q50 176 100 180Q150 176 150 112Q146 146 126 146Q100 138 74 146Q54 146 50 112Z" fill="#1d1511"/>
+        <path d="M76 136Q100 126 124 136Q100 142 76 136Z" fill="#1d1511"/>
+        <!-- boca de boneca -->
+        <path d="M82 148Q100 140 118 148Q100 164 82 148Z" fill="#c8667a"/>
+        <path d="M88 148Q100 144 112 148" fill="none" stroke="#a04a5c" stroke-width="1.5"/>
+        <ellipse cx="100" cy="153" rx="7" ry="2" fill="#fff" opacity=".55"/>
+        <!-- blush -->
+        <ellipse cx="64" cy="124" rx="9" ry="5" fill="#e88" opacity=".25"/><ellipse cx="136" cy="124" rx="9" ry="5" fill="#e88" opacity=".25"/>
+      </svg>
+    </div>
+  </div>
+
+  <p class="when"><span id="date">Quinta, 17 dez</span><small id="time">15h00</small></p>
+  <div class="chips"><span class="chip">5 minutinhos</span><span class="chip">sem pressa</span><span class="chip">🍂</span></div>
+
+  <div class="row">
+    <div class="mini"><svg viewBox="0 0 200 240"><use href="#none"/></svg></div>
+    <div><div class="lbl">Anfitrião</div><div class="host" id="host">Seu nome</div></div>
+  </div>
+  <p class="place">📍 <span id="place">Local secreto (te encontro na saída)</span></p>
+  <p class="msg" id="msg">Preciso de uma pausa e da melhor companhia. Bora comigo?</p>
+
+  <div class="btns">
+    <button class="yes" id="yes">Bora 🚬</button>
+    <button class="no" id="no">Hoje não</button>
+  </div>
+  <div id="resp" role="status"></div>
+</main>
+
+<script>
+/* ========== CONFIGURE AQUI ========== */
+const CONFIG = {
+  titulo: "pausa pro cigarrinho 🚬💨",
+  data: "Quinta, 17 dez",
+  hora: "AGORA",
+  anfitriao: "Euzinho",
+  local: "Local secreto (te encontro na saída)",
+  mensagem: "Preciso de uma pausa e da melhor companhia. Bora comigo?",
+  whatsapp: "+55 11 99468-6589" // ex: "5511999999999" (só números, com DDI). Vazio = ela escolhe o contato
+};
+/* ==================================== */
+const $=id=>document.getElementById(id);
+$("title").textContent=CONFIG.titulo; document.title=CONFIG.titulo;
+$("date").textContent=CONFIG.data; $("time").textContent=CONFIG.hora;
+$("host").textContent=CONFIG.anfitriao; $("place").textContent=CONFIG.local; $("msg").textContent=CONFIG.mensagem;
+
+// mini avatar = cópia do avatar grande
+document.querySelector(".mini svg").innerHTML=document.querySelector(".card svg").innerHTML;
+
+// folhas caindo
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const cores=["#d9782b","#b9541e","#e8a53a","#c2461b"];
+  for(let i=0;i<26;i++){
+    const l=document.createElement("div");
+    const c=cores[i%cores.length], s=18+Math.random()*20;
+    l.className="leaf"+(i%5===0?" f":"");
+    l.style.cssText=`left:${Math.random()*100}vw;width:${s}px;height:${s}px;animation-duration:${7+Math.random()*7}s;animation-delay:${-Math.random()*14}s;--sx:${(Math.random()-.5)*160}px;`+
+      `background:url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 1C5 7 3 14 12 23c9-9 7-16 0-22Z' fill='${c}'/><path d='M12 4v17' stroke='#6b2d0f' stroke-width='1' opacity='.5'/></svg>`)}") center/contain no-repeat`;
+    document.body.appendChild(l);
+  }
+}
+
+// respostas
+function resposta(html){const r=$("resp");r.innerHTML=html;r.style.display="block";r.scrollIntoView({behavior:"smooth",block:"center"})}
+function wa(texto){const n=CONFIG.whatsapp;return `https://wa.me/${n}?text=${encodeURIComponent(texto)}`}
+$("yes").onclick=()=>resposta(`Fechou! Te espero ${CONFIG.hora} 🚬<br><a href="${wa("Bora! Confirmado pra "+CONFIG.titulo+" 🚬")}" target="_blank" rel="noopener">Avisar no WhatsApp</a>`);
+let fugas=0;
+$("no").onclick=()=>{
+  fugas++;
+  const t=["Tem certeza? 🥺","Só 5 minutinhos...","Eu levo o isqueiro 🔥"];
+  if(fugas<=3){$("no").textContent=t[fugas-1];$("yes").style.flex=1+fugas*.6}
+  else resposta(`Tudo bem, fica pra próxima 💛<br><a href="${wa("Hoje não dá, mas fica pra próxima 💛")}" target="_blank" rel="noopener">Avisar no WhatsApp</a>`);
+};
+</script>
+</body>
+</html>
